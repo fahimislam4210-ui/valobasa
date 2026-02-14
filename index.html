@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#ff4e8a,#ff9a9e);
+    }
+
+    .card{
+        background:white;
+        width:350px;
+        padding:30px;
+        border-radius:20px;
+        text-align:center;
+        box-shadow:0 15px 30px rgba(0,0,0,0.2);
+        position:relative;
+        overflow:hidden;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float{
+        0%{transform:translateY(0);}
+        50%{transform:translateY(-10px);}
+        100%{transform:translateY(0);}
+    }
+
+    .heart{
+        font-size:60px;
+        color:#ff4e8a;
+        animation: beat 1s infinite;
+    }
+
+    @keyframes beat{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+        100%{transform:scale(1);}
+    }
+
+    h1{
+        color:#ff4e8a;
+        margin:15px 0;
+    }
+
+    p{
+        color:#555;
+        font-size:16px;
+        margin-bottom:20px;
+    }
+
+    button{
+        padding:10px 20px;
+        border:none;
+        border-radius:25px;
+        background:#ff4e8a;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#e6005c;
+        transform:scale(1.1);
+    }
+</style>
+
+</head>
+<body>
+
+<div class="card">
+    <div class="heart">❤</div>
+    <h1>Happy Valentine's Day 💖</h1>
+    <p>তুমি আমার জীবনের সবচেয়ে সুন্দর অনুভূতি।  
+       সবসময় এমনই থেকো আমার পাশে। ❤️</p>
+    <button>Love You Forever</button>
+</div>
+
+</body>
+</html>
